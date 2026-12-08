@@ -1,0 +1,9 @@
+# 批处理必须是 CRLF,否则 cmd.exe 会解析错乱
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+*.js text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.css text eol=lf
+*.html text eol=lf
