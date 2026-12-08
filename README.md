@@ -4,6 +4,8 @@
 
 > Windows x64 便携版 · 解压即用 · 不需要安装 · 不需要管理员权限
 
+**直接下载：** [tc-jailbreak-toolkit-1.0.1-win-x64.zip](https://github.com/mton83092-stack/tc-jailbreak-toolkit/releases/download/v1.0.1/tc-jailbreak-toolkit-1.0.1-win-x64.zip) （80 MB，含内置 Node 运行时）
+
 - 文档站：<https://tcpojia.top>
 - 工具包说明页：<https://tcpojia.top/posts/ai-jailbreak-toolkit>
 - Telegram 频道：<https://t.me/tcpjai>
