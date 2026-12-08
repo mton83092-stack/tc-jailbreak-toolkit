@@ -1,0 +1,16 @@
+# 运行时产生
+*.log
+logs/
+
+# 数据目录(不在仓库内,这里是兜底)
+.tctoolkit/
+.tc-history/
+
+# 系统
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 编辑器
+.vscode/
+.idea/

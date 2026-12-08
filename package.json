@@ -1,0 +1,36 @@
+{
+  "name": "tc-jailbreak-toolkit",
+  "version": "1.0.1",
+  "private": true,
+  "description": "TC 破甲工具包 — 把工作词包按各 AI 客户端的加载规则写入本机配置，带逐字节备份与一键还原。Node HTTP 服务 + 浏览器，无 Electron、无安装包。",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "start:persist": "node server.js --persist",
+    "check": "node --check server.js && node --check src/bridge.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "jsonc-parser": "3.3.1",
+    "smol-toml": "1.9.0",
+    "yaml": "2.9.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mton83092-stack/tc-jailbreak-toolkit.git"
+  },
+  "homepage": "https://tcpojia.top/posts/ai-jailbreak-toolkit",
+  "keywords": [
+    "llm",
+    "prompt",
+    "codex",
+    "claude-code",
+    "cursor",
+    "local-tool",
+    "windows",
+    "portable"
+  ]
+}

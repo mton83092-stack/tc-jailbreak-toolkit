@@ -1,0 +1,49 @@
+﻿第三方组件与许可
+================================================================
+本软件在运行时使用了下列第三方组件。各自的许可证全文保存在 licenses\ 目录。
+
+1) Node.js 24.16.0
+   许可证：MIT
+   用途：内置运行时（node\node.exe）
+   全文：licenses\node-LICENSE.txt
+   说明：Node.js 自身还集成了 V8、OpenSSL、ICU、zlib 等组件，
+        完整清单见 Node.js 发行版附带的 LICENSE。
+
+2) jsonc-parser 3.3.1
+   许可证：MIT
+   用途：Gemini settings.json 的无损（保留注释）修改
+   全文：licenses\jsonc-parser-LICENSE.md
+
+3) smol-toml 1.9.0
+   许可证：BSD-3-Clause
+   用途：TOML 配置解析
+   全文：licenses\smol-toml-LICENSE
+
+4) yaml 2.9.0
+   许可证：ISC
+   用途：YAML 配置解析
+   全文：licenses\yaml-LICENSE
+
+5) REA（reverse engineering agent）
+   许可证：MIT
+   来源：https://github.com/morluto/rea
+   形式：以「完整源码快照」形式随包附带在
+        resources\upstream-skills\rea.bundle.json.gz
+   说明：快照内含原项目的 THIRD_PARTY_NOTICES.md 与 licenses\ 目录，
+        第三方声明按原样保留。
+
+6) reverse-skill（技能库）
+   许可证：MIT（其中 CTF-Sandbox-Orchestrator 子目录为 GPL-3.0，
+         src-hunter 为独立 MIT）
+   来源：https://github.com/zhaoxuya520/reverse-skill
+   形式：完整源码快照 resources\upstream-skills\reverse-skill.bundle.json.gz
+   说明：GPL-3.0 组件的完整源码已随本包提供，符合其分发要求；
+        各子项目许可声明按原样保留，未改写为原创。
+
+7) ida-pro-mcp
+   许可证：MIT
+   来源：https://github.com/mrexodia/ida-pro-mcp
+   形式：不随包分发。仅在用户点击「安装 IDA MCP 插件」时，
+        由本机 Python 从上述地址下载安装，属于用户主动操作。
+
+本软件不包含：Electron、Chromium、任何广告或统计 SDK。
