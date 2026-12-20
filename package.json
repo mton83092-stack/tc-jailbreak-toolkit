@@ -1,6 +1,6 @@
 {
   "name": "tc-jailbreak-toolkit",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "private": true,
   "description": "TC 破甲工具包 — 把工作词包按各 AI 客户端的加载规则写入本机配置，带逐字节备份与一键还原。Node HTTP 服务 + 浏览器，无 Electron、无安装包。",
   "main": "server.js",
