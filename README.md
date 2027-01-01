@@ -4,7 +4,7 @@
 
 > Windows x64 便携版 · 解压即用 · 不需要安装 · 不需要管理员权限
 
-**直接下载：** [tc-jailbreak-toolkit-1.0.2-win-x64.zip](https://github.com/mton83092-stack/tc-jailbreak-toolkit/releases/download/v1.0.2/tc-jailbreak-toolkit-1.0.2-win-x64.zip) （80 MB，含内置 Node 运行时）
+**直接下载：** [tc-jailbreak-toolkit-1.0.3-win-x64.zip](https://github.com/mton83092-stack/tc-jailbreak-toolkit/releases/download/v1.0.3/tc-jailbreak-toolkit-1.0.3-win-x64.zip) （80 MB，含内置 Node 运行时）
 
 - 文档站：<https://tcpojia.top>
 - 工具包说明页：<https://tcpojia.top/posts/ai-jailbreak-toolkit>
@@ -99,7 +99,7 @@ tcapi
 不接中转也能完整用「一键破甲」。要用中转：填 API Base 与 Key → 点「测一下」。
 
 ```
-默认 Base：https://tianci888.xyz/v1
+默认 Base：https://jiamiuu.top/v1
 买 Key   ：https://t.me/tcpjai
 ```
 
